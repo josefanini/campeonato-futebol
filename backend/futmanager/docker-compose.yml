@@ -1,0 +1,8 @@
+version: '3.8'
+
+services:
+  backend:
+    container_name: futmanager-container
+    build: .
+    ports:
+      - "8081:8081"
