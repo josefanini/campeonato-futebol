@@ -1,4 +1,5 @@
-Formulário de Adição de Jogador
+HEAD
+Desenvolvimento de uma API REST para um sistema de gerenciamento de campeonato de futebol
 Este é um componente de formulário em React para adicionar novos jogadores a um sistema de gerenciamento de futebol. Ele se comunica com uma API de backend para persistir os dados e inclui lógica de tratamento de erros para exibir mensagens de validação.
 
 Sobre o Projeto
@@ -49,3 +50,4 @@ Campos de Entrada: O formulário inclui campos obrigatórios para nome, dataNasc
 Seleção de Time: O campo "Time" é um dropdown que busca a lista de times do backend.
 
 Validação de Erros: Se o backend retornar um erro de validação (status 400), o formulário tentará extrair as mensagens de erro e as exibirá abaixo de cada campo correspondente. Isso é feito através de uma expressão regular robusta que analisa a resposta do backend.
+
